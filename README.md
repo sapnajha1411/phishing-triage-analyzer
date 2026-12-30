@@ -24,10 +24,12 @@ Requires Python 3. No extra libraries needed.
 
 ```
 File: sample_suspicious.eml
-Score: 12 -> HIGH RISK
-  - From (example-company.com) aur Reply-To (gmail.com) alag hain
+Score: 10 -> HIGH RISK
   - Authentication fail: spf=fail
+  - Authentication fail: dkim=none
+  - Authentication fail: dmarc=fail
   - Urgency word: '24 hours'
+  - Urgency word: 'within 24'
   - Suspicious link domain: example-company-test.net
 ```
 
