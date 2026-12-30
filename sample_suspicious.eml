@@ -1,0 +1,8 @@
+From: HR <hr@example-company.com>
+To: candidate@example.com
+Subject: Complete your next steps within 24 hours
+Authentication-Results: mx.example.com; spf=fail; dkim=none; dmarc=fail
+Content-Type: text/plain; charset=utf-8
+
+Dear Applicant,
+Verify your account within 24 hours: https://example-company-test.net/signup
